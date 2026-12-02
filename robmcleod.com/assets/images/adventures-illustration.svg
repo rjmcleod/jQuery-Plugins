@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1800' height='1013' viewBox='0 0 1800 1013' role='img' aria-label='The Adventures with Frisbee Rob (placeholder)'>
+<defs><pattern id='p' width='28' height='28' patternUnits='userSpaceOnUse' patternTransform='rotate(35)'><line x1='0' y1='0' x2='0' y2='28' stroke='#E5D7B6' stroke-width='1'/></pattern></defs>
+<rect width='100%' height='100%' fill='#EFE4CB'/><rect width='100%' height='100%' fill='url(#p)' opacity='.55'/>
+<path d='M -90 831 Q 810 51 1890 385' fill='none' stroke='#12305A' stroke-opacity='.35' stroke-width='4.1' stroke-dasharray='12 18'/>
+<ellipse cx='1800' cy='375' rx='51' ry='16' fill='#12305A' opacity='.35'/>
+<g font-family='Helvetica Neue, Arial, sans-serif' fill='#12305A' text-anchor='middle'>
+<text x='50%' y='451' font-size='22' letter-spacing='5.6' opacity='.75'>ILLUSTRATION PLACEHOLDER · 1800×1013</text>
+<text x='50%' y='522' font-size='51' font-weight='700'>The Adventures with Frisbee Rob</text>
+<text x='50%' y='572' font-size='26' opacity='.8'>Published artwork: young Rob with his red Frisbee (keep 16:9)</text>
+</g></svg>

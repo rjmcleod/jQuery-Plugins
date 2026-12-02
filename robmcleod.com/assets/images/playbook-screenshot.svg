@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='1000' viewBox='0 0 1600 1000' role='img' aria-label='Frisbee Playbook (placeholder)'>
+<defs><pattern id='p' width='28' height='28' patternUnits='userSpaceOnUse' patternTransform='rotate(35)'><line x1='0' y1='0' x2='0' y2='28' stroke='#E1E8E4' stroke-width='1'/></pattern></defs>
+<rect width='100%' height='100%' fill='#EEF2F0'/><rect width='100%' height='100%' fill='url(#p)' opacity='.55'/>
+<path d='M -80 820 Q 720 50 1680 380' fill='none' stroke='#16322A' stroke-opacity='.35' stroke-width='4.0' stroke-dasharray='12 18'/>
+<ellipse cx='1600' cy='370' rx='50' ry='16' fill='#16322A' opacity='.35'/>
+<g font-family='Helvetica Neue, Arial, sans-serif' fill='#16322A' text-anchor='middle'>
+<text x='50%' y='445' font-size='22' letter-spacing='5.5' opacity='.75'>SCREENSHOT PLACEHOLDER · 1600×1000</text>
+<text x='50%' y='515' font-size='50' font-weight='700'>Frisbee Playbook</text>
+<text x='50%' y='564' font-size='26' opacity='.8'>Real screenshot of the platform (game library view)</text>
+</g></svg>

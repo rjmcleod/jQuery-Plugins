@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='1500' viewBox='0 0 1200 1500' role='img' aria-label='Rob McLeod — hero portrait (placeholder)'>
+<defs><pattern id='p' width='28' height='28' patternUnits='userSpaceOnUse' patternTransform='rotate(35)'><line x1='0' y1='0' x2='0' y2='28' stroke='#D6D2C8' stroke-width='1'/></pattern></defs>
+<rect width='100%' height='100%' fill='#E4E1D9'/><rect width='100%' height='100%' fill='url(#p)' opacity='.55'/>
+<path d='M -60 1230 Q 540 75 1260 570' fill='none' stroke='#171C24' stroke-opacity='.35' stroke-width='4.8' stroke-dasharray='14 22'/>
+<ellipse cx='1200' cy='555' rx='60' ry='19' fill='#171C24' opacity='.35'/>
+<g font-family='Helvetica Neue, Arial, sans-serif' fill='#171C24' text-anchor='middle'>
+<text x='50%' y='684' font-size='26' letter-spacing='6.6' opacity='.75'>PHOTO PLACEHOLDER · 1200×1500</text>
+<text x='50%' y='768' font-size='60' font-weight='700'>Rob McLeod — hero portrait</text>
+<text x='50%' y='827' font-size='31' opacity='.8'>Rob in motion: mid-throw, confident, outdoors</text>
+</g></svg>

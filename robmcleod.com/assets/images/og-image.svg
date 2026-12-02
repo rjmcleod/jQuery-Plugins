@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Social sharing image concept. Replace the dashed photo panel with an authentic
+       photograph of Rob (e.g. <image href="hero-rob.jpg" .../>), then re-export to og-image.png. -->
+  <rect width="1200" height="630" fill="#F7F5F0"/>
+  <g>
+    <rect x="760" y="0" width="440" height="630" fill="#E4E1D9"/>
+    <rect x="776" y="16" width="408" height="598" fill="none" stroke="#171C24" stroke-opacity=".25" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text x="980" y="320" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#5D6776">PHOTO OF ROB</text>
+  </g>
+  <path d="M -10 560 C 220 560, 380 300, 640 300 S 940 360, 1210 120" fill="none" stroke="#171C24" stroke-opacity=".28" stroke-width="2" stroke-dasharray="3 12" stroke-linecap="round"/>
+  <ellipse cx="830" cy="118" rx="44" ry="16" transform="rotate(-12 830 118)" fill="#D93632"/>
+  <text x="72" y="98" font-family="Sora, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3.5" fill="#5D6776">SPEAKER · EDUCATOR · WORLD RECORD HOLDER</text>
+  <g font-family="Sora, Arial, sans-serif" font-weight="800" fill="#171C24" letter-spacing="-5">
+    <text x="66" y="230" font-size="100">Discover</text>
+    <text x="66" y="330" font-size="100">What You're</text>
+    <text x="66" y="430" font-size="100"><tspan font-family="Instrument Serif, Georgia, serif" font-style="italic" font-weight="400" fill="#D93632" letter-spacing="-1" font-size="112">Capable</tspan> Of.</text>
+  </g>
+  <text x="72" y="548" font-family="Sora, Arial, sans-serif" font-size="30" font-weight="700" fill="#171C24" letter-spacing="-1">Rob McLeod</text>
+  <circle cx="263" cy="540" r="6" fill="#D93632"/>
+  <text x="72" y="584" font-family="Inter, Arial, sans-serif" font-size="20" fill="#5D6776">robmcleod.com</text>
+</svg>

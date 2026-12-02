@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#171C24"/>
+  <path d="M10 46 C 22 46, 28 22, 44 20" fill="none" stroke="#F7F5F0" stroke-opacity=".55" stroke-width="2.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <ellipse cx="47" cy="19" rx="9" ry="4" transform="rotate(-14 47 19)" fill="#D93632"/>
+  <text x="11" y="50" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="20" fill="#F7F5F0" letter-spacing="-1">RM</text>
+</svg>
